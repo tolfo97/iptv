@@ -22,7 +22,8 @@ Para usar no seu player favorito (VLC, IPTV Smarters, Kodi, etc.), utilize os li
 | Playlist | Descrição | Link |
 | :--- | :--- | :--- |
 | **Brasil Full** | Todos os canais brasileiros disponíveis. | `https://github.com/iptv-com/iptv/raw/refs/heads/main/lists/brazil.m3u` |
-| **Canais Abertos** | Canais FAST gratuitos da grade Samsung TV Plus Brasil, com guia EPG, para APL TV. | `https://github.com/tolfo97/iptv/raw/main/lists/abertos.m3u` |
+| **Canais Abertos** | Canais FAST gratuitos da grade Samsung TV Plus Brasil, com guia EPG, para APL TV. | `https://github.com/tolfo97/iptv/raw/main/lists/abertos.m3u` | 
+| **Brasil Completa** | 236 canais em portugues: Pluto TV Brasil, abertos, regionais e legislativos, com guia EPG. | `https://github.com/tolfo97/iptv/raw/main/lists/brasil.m3u` |
 
 ---
 
