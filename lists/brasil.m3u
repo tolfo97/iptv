@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://i.mjh.nz/PlutoTV/br.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz"
-# Lista brasileira ampliada para APL TV: 236 canais, somente audio em portugues ou sem fala, stream publico legitimo identificavel.
+# Lista brasileira ampliada para APL TV: 241 canais, somente audio em portugues ou sem fala, stream publico legitimo identificavel.
 # Inclui os 41 FAST da grade Samsung TV Plus Brasil + catalogo Pluto TV Brasil + abertos/regionais/legislativos/educativos com stream oficial ou CDN identificavel.
 # Atualizada em 28/12/2026. Sem canal pago, sem restream por IP puro, sem URL interna de Samsung/LG. Reproducao nao testada canal a canal.
 #EXTINF:-1 tvg-id="AratuOn.br@SD" tvg-logo="https://i.imgur.com/Ht4jCab.png" group-title="Notícias",Aratu On
@@ -30,6 +30,10 @@ https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
 #EXTINF:-1 tvg-id="VEJAPlusTV.br@HD" tvg-chno="2059" group-title="Notícias",Veja+ TV
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
+#EXTINF:-1 tvg-id="CanalRural.br@SD" tvg-chno="2080" tvg-logo="https://i.imgur.com/w9R9IIX.png" group-title="Notícias",Canal Rural
+https://evpp.mm.uol.com.br/canal_rural/aovivo.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="PlutoTV/br#6317ba014d4d040007227f72" tvg-chno="2040" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Jovem_Pan_logo_2018.svg/960px-Jovem_Pan_logo_2018.svg.png" group-title="Notícias",Jovem Pan News
+https://jmp2.uk/plu-6317ba014d4d040007227f72.m3u8
 #EXTINF:-1 tvg-id="BoasNovas.br@SD" tvg-logo="https://i.imgur.com/ZqhizdP.png" group-title="Abertos Nacionais",Boas Novas
 https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="COMBrasil.br@SD" tvg-logo="https://i.imgur.com/GrjGwKM.png" group-title="Abertos Nacionais",COM Brasil
@@ -44,6 +48,10 @@ https://maystreaming.cloudecast.com/redemeio/index.m3u8
 https://isaocorp.cloudecast.com/ngt/index.m3u8
 #EXTINF:-1 tvg-id="SBTNacional.br@SD" tvg-logo="https://i.imgur.com/tc1ALuu.png" group-title="Abertos Nacionais",SBT Nacional
 https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+#EXTINF:-1 tvg-id="TVBrasil.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png" group-title="Abertos Nacionais",TV Brasil
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="TVCultura.br@SD" tvg-logo="https://i.ibb.co/nm0jXMM/cultura-3x.png" group-title="Abertos Nacionais",TV Cultura
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-id="AmazonSat.br@SD" tvg-logo="https://i.imgur.com/7rjCS5i.png" group-title="Regionais",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="ArarunaTV.br@SD" tvg-logo="https://i.imgur.com/jl39ula.png" group-title="Regionais",Araruna TV
@@ -474,3 +482,5 @@ https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
 #EXTINF:-1 tvg-id="TVUniversal.br@SD" tvg-logo="https://i.imgur.com/TIsk5zN.png" group-title="Religiosos",TV Universal
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="TVAparecida.br@SD" tvg-chno="2077" group-title="Religiosos",TV Aparecida
+https://cdn.live.br1.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
