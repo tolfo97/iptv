@@ -21,7 +21,7 @@ Para usar no seu player favorito (VLC, IPTV Smarters, Kodi, etc.), utilize o lin
 
 | Playlist | Descrição | Link |
 | :--- | :--- | :--- |
-| **Brasil Completa**  | 213 canais em portugues: Pluto TV Brasil, abertos, regionais e legislativos, com guia EPG. | `https://github.com/tolfo97/iptv/raw/main/lists/brasil.m3u` |
+| **Brasil Completa**  | 212 canais em portugues: Pluto TV Brasil, abertos, regionais e legislativos, com guia EPG. | `https://github.com/tolfo97/iptv/raw/main/lists/brasil.m3u` |
 
 ---
 
