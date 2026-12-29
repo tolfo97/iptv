@@ -15,14 +15,13 @@ Este projeto é uma ramificação estratégica focada na lusofonia (Brasil e pa�
 
 ---
 
-## 🔗 Links das Listas (M3U)
+## 🔗 Link da Lista (M3U)
 
-Para usar no seu player favorito (VLC, IPTV Smarters, Kodi, etc.), utilize os links abaixo:
+Para usar no seu player favorito (VLC, IPTV Smarters, Kodi, etc.), utilize o link abaixo:
 
 | Playlist | Descrição | Link |
 | :--- | :--- | :--- |
-| **Brasil Full** | Todos os canais brasileiros disponíveis. | `https://github.com/iptv-com/iptv/raw/refs/heads/main/lists/brazil.m3u` |
-| **Brasil Completa**  | 239 canais em portugues: Pluto TV Brasil, abertos, regionais e legislativos, com guia EPG. | `https://github.com/tolfo97/iptv/raw/main/lists/brasil.m3u` |
+| **Brasil Completa**  | 195 canais em portugues: Pluto TV Brasil, abertos, regionais e legislativos, com guia EPG. | `https://github.com/tolfo97/iptv/raw/main/lists/brasil.m3u` |
 
 ---
 
