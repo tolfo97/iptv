@@ -1,7 +1,4 @@
 #EXTM3U x-tvg-url="https://i.mjh.nz/PlutoTV/br.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz"
-# Lista brasileira ampliada para APL TV: 241 canais, somente audio em portugues ou sem fala, stream publico legitimo identificavel.
-# Inclui os 41 FAST da grade Samsung TV Plus Brasil + catalogo Pluto TV Brasil + abertos/regionais/legislativos/educativos com stream oficial ou CDN identificavel.
-# Atualizada em 28/12/2026. Sem canal pago, sem restream por IP puro, sem URL interna de Samsung/LG. Reproducao nao testada canal a canal.
 #EXTINF:-1 tvg-id="AratuOn.br@SD" tvg-logo="https://i.imgur.com/Ht4jCab.png" group-title="Notícias",Aratu On
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTV/br#666c9c60a7efd40008f552f0" tvg-chno="2053" group-title="Notícias",BM&C News

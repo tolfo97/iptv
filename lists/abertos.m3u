@@ -1,7 +1,4 @@
 #EXTM3U x-tvg-url="https://i.mjh.nz/PlutoTV/br.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz"
-# Lista pessoal de canais FAST gratuitos que tambem existem no Samsung TV Plus Brasil (grade dez/2026, 162 canais).
-# Atualizada em 28/12/2026: 41 canais, somente audio em portugues ou canais sem fala (musica/natureza/comedia visual), stream publico legitimo.
-# Nao sao os enderecos internos da Samsung. tvg-chno = numero na grade Samsung. EPG: guias XMLTV no cabecalho.
 #EXTINF:-1 tvg-id="PlutoTV/br#6102e04e9ab1db0007a980a1" tvg-chno="2038" tvg-logo="https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoPNG.png" group-title="Noticias",Record News
 https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br@SD" tvg-chno="2039" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg" group-title="Noticias",SBT News
