@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="Guia EPG da lista brasil.m3u (uso pessoal)" source-info-name="Pluto TV BR i.mjh.nz, limaalef/BrazilTVEPG, rootcoder/epgtv, epgshare01 BR1/BR2" date="20261228224537 -0400">
+<tv generator-info-name="Guia EPG da lista brasil.m3u (uso pessoal)" source-info-name="Pluto TV BR i.mjh.nz, limaalef/BrazilTVEPG, rootcoder/epgtv, epgshare01 BR1/BR2" date="20261228225409 -0400">
   <channel id="CNNBrasil.br@SD">
     <display-name lang="pt">CNN Brasil</display-name>
   </channel>
@@ -457,9 +457,6 @@
   </channel>
   <channel id="TVBrasil.br@SD">
     <display-name lang="pt">TV Brasil</display-name>
-  </channel>
-  <channel id="TVCamara.br@SD">
-    <display-name lang="pt">TV Câmara</display-name>
   </channel>
   <channel id="TVCultura.br@SD">
     <display-name lang="pt">TV Cultura</display-name>
@@ -2971,14 +2968,6 @@ Gêneros: Sports</desc>
     <desc lang="pt">Sinopse não disponível.</desc>
     <episode-num system="xmltv_ns">17.1</episode-num>
   </programme>
-  <programme start="20261228193731 -0400" stop="20261228194931 -0400" channel="MrBeanLiveAction.uk@SD">
-    <title lang="pt">Mr. Bean - T02E22</title>
-    <sub-title lang="pt">Hotel Bean</sub-title>
-    <desc lang="pt">2015. O Sr. Bean recebe alguns hóspedes inesperados que acham que ele administra um hotel!
-Gêneros: Comedy</desc>
-    <date>2015</date>
-    <episode-num system="xmltv_ns">1.21</episode-num>
-  </programme>
   <programme start="20261228194931 -0400" stop="20261228200131 -0400" channel="MrBeanLiveAction.uk@SD">
     <title lang="pt">Mr. Bean - T02E23</title>
     <sub-title lang="pt">Feijão Jurássico</sub-title>
@@ -3418,14 +3407,6 @@ Gêneros: Comedy</desc>
 Gêneros: Comedy</desc>
     <date>1</date>
     <episode-num system="xmltv_ns">2.25</episode-num>
-  </programme>
-  <programme start="20261229065231 -0400" stop="20261229070431 -0400" channel="MrBeanLiveAction.uk@SD">
-    <title lang="pt">Mr. Bean - T01E01</title>
-    <sub-title lang="pt">Na natureza</sub-title>
-    <desc lang="pt">1. O Sr. Bean decide tornar-se fotógrafo de vida selvagem.
-Gêneros: Comedy</desc>
-    <date>1</date>
-    <episode-num system="xmltv_ns">0.0</episode-num>
   </programme>
   <programme start="20261229070431 -0400" stop="20261229071631 -0400" channel="MrBeanLiveAction.uk@SD">
     <title lang="pt">Mr. Bean - T01E02</title>
@@ -4727,15 +4708,6 @@ Gêneros: Comedy</desc>
     <date>1</date>
     <episode-num system="xmltv_ns">0.8</episode-num>
   </programme>
-  <programme start="20261228192800 -0400" stop="20261228195400 -0400" channel="PlutoTV/br#5f12136385bccc00070142ed">
-    <title lang="pt">Yu-Gi-Oh! Classic BR - T05E09</title>
-    <sub-title lang="pt">Uma Luta em uma Cidadezinha, Parte 2</sub-title>
-    <desc lang="pt">2023. Yugi encontra o sequestrador de seu avô, mas é realmente um sequestro? A verdade é dolorosa – literalmente!
-Gêneros: Anime
-Diretor: Kunihisa Sugishima, Hiroyuki Kakudo, Toru Yamada</desc>
-    <date>2023</date>
-    <episode-num system="xmltv_ns">4.8</episode-num>
-  </programme>
   <programme start="20261228195400 -0400" stop="20261228202000 -0400" channel="PlutoTV/br#5f12136385bccc00070142ed">
     <title lang="pt">Yu-Gi-Oh! Classic BR - T05E10</title>
     <sub-title lang="pt">Um Passo para Frente, Parte 1</sub-title>
@@ -5841,16 +5813,6 @@ Gêneros: Children &amp; Family</desc>
     <desc lang="pt">1. Quando o avião da guarda florestal cai em uma savana Rusty e Ruby percebem que precisam de um novo veículo que possa não só viajar grandes distâncias, mas também ajudá-los em suas construções. Portanto, nasce o laboratório Rivet móvel!
 Gêneros: Children &amp; Family</desc>
     <date>1</date>
-    <episode-num system="xmltv_ns">1.1</episode-num>
-  </programme>
-  <programme start="20261228193400 -0400" stop="20261228194600 -0400" channel="PlutoTV/br#5f1214a637c6fd00079c652f">
-    <title lang="pt">Talking Tom e Amigos - T02E02</title>
-    <sub-title lang="pt">O Primeiro Encontro Radical</sub-title>
-    <desc lang="pt">2021. As coisas andam estranhas entre o Talking Tom e a Talking Angela desde que se beijaram, e eles não sabem como lidar com isso! O Tom percebe que precisa encontrar um jeito legal de convidar a Angela para sair.
-Gêneros: Children &amp; Family
-Elenco: Colin Hanks, James Adomian, Tom Kenny, Lisa Schwartz, Maria Bamford
-Diretor: Fernando Pomares</desc>
-    <date>2021</date>
     <episode-num system="xmltv_ns">1.1</episode-num>
   </programme>
   <programme start="20261228194600 -0400" stop="20261228195800 -0400" channel="PlutoTV/br#5f1214a637c6fd00079c652f">
@@ -9516,12 +9478,6 @@ Gêneros: Comedy</desc>
 Gêneros: Comedy</desc>
     <date>1970</date>
   </programme>
-  <programme start="20261228191600 -0400" stop="20261228194800 -0400" channel="PlutoTV/br#5f515ebac01c0f00080e8439">
-    <title lang="pt">We Heart Animals</title>
-    <desc lang="pt">1970. An episode that will make anyone a cat person.
-Gêneros: Variety Show</desc>
-    <date>1970</date>
-  </programme>
   <programme start="20261228194800 -0400" stop="20261228202000 -0400" channel="PlutoTV/br#5f515ebac01c0f00080e8439">
     <title lang="pt">We Heart Animals</title>
     <desc lang="pt">1970. Cat naps aren't just for cats.
@@ -10261,16 +10217,6 @@ Gêneros: Children &amp; Family</desc>
 Gêneros: Children &amp; Family</desc>
     <date>1</date>
     <episode-num system="xmltv_ns">1.65</episode-num>
-  </programme>
-  <programme start="20261228190413 -0400" stop="20261228195313 -0400" channel="PlutoTV/br#5f6108d8cc331900075e98e4">
-    <title lang="pt">Are You The One? - T06E09</title>
-    <sub-title lang="pt">O Conto dos Dois Jogadores</sub-title>
-    <desc lang="pt">2017. A paranoia toma conta da casa quando Audrey vê uma possível conexão entre Michael e Geles. A casa começa a explorar novos pares.
-Gêneros: Reality
-Elenco: Laplante Rob, Schultz Howard, Spangler Jeff, Jenkins Terrence
-Diretor: Terbieten Luke</desc>
-    <date>2017</date>
-    <episode-num system="xmltv_ns">5.8</episode-num>
   </programme>
   <programme start="20261228195313 -0400" stop="20261228204213 -0400" channel="PlutoTV/br#5f6108d8cc331900075e98e4">
     <title lang="pt">Are You The One? - T06E10</title>
@@ -11398,14 +11344,6 @@ Elenco: Sylvester Stallone, Harvey Keitel, Ray Liotta, Robert De Niro, Janeane G
 Diretor: James Mangold</desc>
     <date>1997</date>
   </programme>
-  <programme start="20261228175400 -0400" stop="20261228195300 -0400" channel="PlutoTV/br#5fa991b1f09e020007e78626">
-    <title lang="pt">Julgamento</title>
-    <desc lang="pt">2001. Franco Macalousso é tido como o salvador da humanidade, mas um grupo dissidente sabe sobre suas intenções satânicas. Quando uma das líderes da resistência é presa e vai a julgamento, o defensor encontra uma solução inusitada: incluir Deus no processo.
-Gêneros: Drama
-Elenco: Corbin Bernsen, Jessica Steen, Leigh Lewis, Mr. T, Nick Mancuso, Michael Copeman, Marium Carvell, Sandra Caldwell, Patrick Gallagher, Arnold Pinnock
-Diretor: André van Heerden</desc>
-    <date>2001</date>
-  </programme>
   <programme start="20261228195300 -0400" stop="20261228214200 -0400" channel="PlutoTV/br#5fa991b1f09e020007e78626">
     <title lang="pt">Um Elo de Amor</title>
     <desc lang="pt">2021. A história de um adolescente com deficiência mental que interage com seres sobrenaturais que ele chama de "Vigilantes".
@@ -12515,16 +12453,6 @@ Gêneros: Drama</desc>
     <date>1</date>
     <episode-num system="xmltv_ns">2.0</episode-num>
   </programme>
-  <programme start="20261228192300 -0400" stop="20261228195400 -0400" channel="PlutoTV/br#5ffcc5130fd98c0007f2e216">
-    <title lang="pt">Kenan e Kel - T04E01</title>
-    <sub-title lang="pt">Currículo invejável</sub-title>
-    <desc lang="pt">1999. Acidentalmente, Kenan consegue um emprego como vice-presidente executivo de uma empresa e contrata Kel como seu assistente.
-Gêneros: Comedy
-Elenco: Mitchell Kel, Thompson Kenan, Foree Ken
-Diretor: Bass Kim, Fabian Virgil L.</desc>
-    <date>1999</date>
-    <episode-num system="xmltv_ns">3.0</episode-num>
-  </programme>
   <programme start="20261228195400 -0400" stop="20261228202500 -0400" channel="PlutoTV/br#5ffcc5130fd98c0007f2e216">
     <title lang="pt">Kenan e Kel - T04E02</title>
     <sub-title lang="pt">A lua de mel acabou</sub-title>
@@ -13386,14 +13314,6 @@ Diretor: Fernando De Borthole e Gisella De Borthole</desc>
     <date>2018</date>
     <episode-num system="xmltv_ns">2.5</episode-num>
   </programme>
-  <programme start="20261228191900 -0400" stop="20261228194600 -0400" channel="PlutoTV/br#604b79c558393100078faeef">
-    <title lang="pt">Naruto: Crise: A Reunião Dos Onze Da Folha!</title>
-    <sub-title lang="pt">Crise: A Reunião Dos Onze Da Folha!</sub-title>
-    <desc lang="pt">2020. Os Caçadores Especiais ANBU suspeitam que Genno, um carpinteiro da Aldeia Oculta da Folha, roubou plantas importantes da aldeia. Tsunade determina que quem usou Genno pretende atacar a aldeia e coloca todos em um Alerta de Segurança Nível-S!
-Gêneros: Anime</desc>
-    <date>2020</date>
-    <episode-num system="xmltv_ns">0.196</episode-num>
-  </programme>
   <programme start="20261228194600 -0400" stop="20261228201400 -0400" channel="PlutoTV/br#604b79c558393100078faeef">
     <title lang="pt">Naruto Shippuden: Solidão - T03E58</title>
     <sub-title lang="pt">Solidão</sub-title>
@@ -13982,16 +13902,6 @@ Elenco: Ana Paula Padrão, Henrique Fogaça, Erick Jacquin
 Diretor: Patricio Diaz</desc>
     <date>2021</date>
     <episode-num system="xmltv_ns">7.2</episode-num>
-  </programme>
-  <programme start="20261228191900 -0400" stop="20261228194600 -0400" channel="PlutoTV/br#609ae66b359b270007869ff1">
-    <title lang="pt">South Park - T11E11</title>
-    <sub-title lang="pt">Terra da Imaginação: Episódio II</sub-title>
-    <desc lang="pt">2007. Stan e Kyle se tornam prisioneiros do Pentágono até contarem exatamente como chegaram à Terra da Imaginação. Cartman não desistirá da aposta e quer que Kyle chupe suas bolas, conforme o combinado.
-Gêneros: Comedy
-Elenco: April Stewart, Matt Stone, Mona Marshall, Trey Parker
-Diretor: Matt Stone, Trey Parker</desc>
-    <date>2007</date>
-    <episode-num system="xmltv_ns">10.10</episode-num>
   </programme>
   <programme start="20261228194600 -0400" stop="20261228201100 -0400" channel="PlutoTV/br#609ae66b359b270007869ff1">
     <title lang="pt">South Park - T11E12</title>
@@ -16492,14 +16402,13 @@ Diretor: Steve Hoefer</desc>
     <episode-num system="xmltv_ns">4.14</episode-num>
   </programme>
   <programme start="20261229101300 -0400" stop="20261229104100 -0400" channel="PlutoTV/br#620ff46e0a576e0007dc2f89">
-    <title lang="pt">iCarly - T01E01</title>
+    <title lang="pt">iCarly</title>
     <sub-title lang="pt">Piloto</sub-title>
-    <desc lang="pt">2007. Quando Ms. Briggs reprova todos os participantes favoritos de Sam e Carly no show de talentos da escola, as duas garotas decidem criar uma página na internet e fazer um show semanal para mostrar o que elas quiserem.
-Gêneros: Children &amp; Family
-Elenco: Nathan Kress, Jerry Trainor, Miranda Cosgrove, Jennette Mccurdy
-Diretor: Steve Hoefer</desc>
-    <date>2007</date>
-    <episode-num system="xmltv_ns">0.0</episode-num>
+    <desc lang="pt">Quando Ms. Briggs reprova todos os participantes favoritos de Sam e Carly no show de talentos da escola, as duas garotas decidem criar uma página na internet e fazer um show semanal para mostrar o que elas quiserem.</desc>
+    <date>20070101</date>
+    <category lang="pt">Series</category>
+    <category lang="pt">Children</category>
+    <episode-num system="xmltv_ns">S01E01</episode-num>
   </programme>
   <programme start="20261229104100 -0400" stop="20261229110900 -0400" channel="PlutoTV/br#620ff46e0a576e0007dc2f89">
     <title lang="pt">iCarly - T01E02</title>
@@ -16680,16 +16589,6 @@ Elenco: Nathan Kress, Jerry Trainor, Miranda Cosgrove, Jennette Mccurdy
 Diretor: Roger Christiansen</desc>
     <date>2008</date>
     <episode-num system="xmltv_ns">0.19</episode-num>
-  </programme>
-  <programme start="20261228192100 -0400" stop="20261228195000 -0400" channel="PlutoTV/br#624b1c8d4321e200073ee421">
-    <title lang="pt">One Piece - T03E10</title>
-    <sub-title lang="pt">Verdadeiros Monstros! Não Mexa com os Piratas do Barba Branca!</sub-title>
-    <desc lang="pt">2002. Ainda em busca de uma rota para a ilha do céu, os Chapéus de Palha traçam o caminho para Jaya. Enquanto isso, Ace Punho de Fogo pega carona em um navio comandado por Buggy, o Palhaço!
-Gêneros: Anime
-Elenco: Mayumi Tanaka [Luffy], Kazuya Nakai [Zoro], Akemi Okamura [Nami]
-Diretor: Kōnosuke Uda, Junji Shimizu</desc>
-    <date>2002</date>
-    <episode-num system="xmltv_ns">2.9</episode-num>
   </programme>
   <programme start="20261228195000 -0400" stop="20261228201900 -0400" channel="PlutoTV/br#624b1c8d4321e200073ee421">
     <title lang="pt">One Piece - T03E11</title>
@@ -17255,16 +17154,6 @@ Elenco: Jim Bakkum, Martijn Fischer, Matheu Hinzen, Martijn Fischer, Matheu Hinz
 Diretor: Johan Nijenhuis</desc>
     <date>2017</date>
   </programme>
-  <programme start="20261228185712 -0400" stop="20261228194912 -0400" channel="PlutoTV/br#625463563b8ddc0007134aeb">
-    <title lang="pt">Geordie Shore - T02E07</title>
-    <sub-title lang="pt">Episódio 7</sub-title>
-    <desc lang="pt">2012. A lua de mel entre Vicky e Ricci termina e os dois resolvem seguir separados. Gaz abre o jogo com Charlotte e os dois tentam se acertar.
-Gêneros: Reality
-Elenco: Hagan, Holly, Lake, Greg
-Diretor: Max Barber, Michael Rees</desc>
-    <date>2012</date>
-    <episode-num system="xmltv_ns">1.6</episode-num>
-  </programme>
   <programme start="20261228194912 -0400" stop="20261228204112 -0400" channel="PlutoTV/br#625463563b8ddc0007134aeb">
     <title lang="pt">Geordie Shore - T02E08</title>
     <sub-title lang="pt">Episódio 8</sub-title>
@@ -17545,16 +17434,6 @@ Diretor: Max Barber, Michael Rees</desc>
     <date>2011</date>
     <episode-num system="xmltv_ns">5.2</episode-num>
   </programme>
-  <programme start="20261228192000 -0400" stop="20261228194900 -0400" channel="PlutoTV/br#625464a945b6a200079257d1">
-    <title lang="pt">Death Note - T01E19</title>
-    <sub-title lang="pt">Matsuda</sub-title>
-    <desc lang="pt">2008. Matsuda, o elemento do corpo especial encarregado de monitor Misa, decide espionar por conta própria
-Gêneros: Anime
-Elenco: Alexandre Drumond, Ana Lucia, Charles Manuel, Jorge Vasconcellos, José Leonardo, Sergio Cantu
-Diretor: Tetsuro Araki</desc>
-    <date>2008</date>
-    <episode-num system="xmltv_ns">0.18</episode-num>
-  </programme>
   <programme start="20261228194900 -0400" stop="20261228201800 -0400" channel="PlutoTV/br#625464a945b6a200079257d1">
     <title lang="pt">Death Note - T01E20</title>
     <sub-title lang="pt">Improvisação</sub-title>
@@ -17734,16 +17613,6 @@ Elenco: Alexandre Drumond, Ana Lucia, Charles Manuel, Jorge Vasconcellos, José 
 Diretor: Tetsuro Araki</desc>
     <date>2008</date>
     <episode-num system="xmltv_ns">0.36</episode-num>
-  </programme>
-  <programme start="20261229043100 -0400" stop="20261229050000 -0400" channel="PlutoTV/br#625464a945b6a200079257d1">
-    <title lang="pt">Death Note - T01E01</title>
-    <sub-title lang="pt">Renascimento</sub-title>
-    <desc lang="pt">2007. O brilhante, mas entediado estudante da escola Light Yagami encontra-se mantendo o poder da vida e da morte em suas mãos, o Death Note.
-Gêneros: Anime
-Elenco: Alexandre Drumond, Ana Lucia, Charles Manuel, Jorge Vasconcellos, José Leonardo, Sergio Cantu
-Diretor: Tetsuro Araki</desc>
-    <date>2007</date>
-    <episode-num system="xmltv_ns">0.0</episode-num>
   </programme>
   <programme start="20261229050000 -0400" stop="20261229052900 -0400" channel="PlutoTV/br#625464a945b6a200079257d1">
     <title lang="pt">Death Note - T01E02</title>
@@ -18044,14 +17913,6 @@ Elenco: Alexandre Drumond, Ana Lucia, Charles Manuel, Jorge Vasconcellos, José 
 Diretor: Tetsuro Araki</desc>
     <date>2008</date>
     <episode-num system="xmltv_ns">0.30</episode-num>
-  </programme>
-  <programme start="20261228193900 -0400" stop="20261228195400 -0400" channel="PlutoTV/br#62d969fd8451a30007f0fd94">
-    <title lang="pt">Cocoricó - T01E19</title>
-    <sub-title lang="pt">Árvore: Não maltratar as árvores</sub-title>
-    <desc lang="pt">1. A bola com que Júlio brincava prende em um galho e ele fica muito bravo, mas aprende que não se deve maltratar as árvores. Júlio mostra a Oriba como fazer um telefone usando latinhas e barbante.
-Gêneros: Children &amp; Family</desc>
-    <date>1</date>
-    <episode-num system="xmltv_ns">0.18</episode-num>
   </programme>
   <programme start="20261228195400 -0400" stop="20261228200900 -0400" channel="PlutoTV/br#62d969fd8451a30007f0fd94">
     <title lang="pt">Cocoricó - T01E44</title>
@@ -18590,16 +18451,6 @@ Elenco: Álvaro Peterson, Carlota Joaquina, Eduardo Alves, Enrique Serrano, Fern
 Diretor: Fernando Gomes</desc>
     <date>2007</date>
     <episode-num system="xmltv_ns">3.21</episode-num>
-  </programme>
-  <programme start="20261229103400 -0400" stop="20261229104900 -0400" channel="PlutoTV/br#62d969fd8451a30007f0fd94">
-    <title lang="pt">Cocoricó - T01E01</title>
-    <sub-title lang="pt">Água: Diferentes Tipos</sub-title>
-    <desc lang="pt">2003. Júlio brinca com Caco, Lilica e Alípio de identificar gostos e eles aprendem as diferenças entre os tipos de água. Júlio ensina aos amigos jogar boliche utilizando tampas de caneta e tomatinhos.
-Gêneros: Children &amp; Family
-Elenco: Álvaro Peterson, Carlota Joaquina, Eduardo Alves, Enrique Serrano, Fernando Gomes, Hugo Picchi, Magda Crudelli, Neusa de Souza, Rubinho Louzada
-Diretor: Fernando Gomes</desc>
-    <date>2003</date>
-    <episode-num system="xmltv_ns">0.0</episode-num>
   </programme>
   <programme start="20261229104900 -0400" stop="20261229110300 -0400" channel="PlutoTV/br#62d969fd8451a30007f0fd94">
     <title lang="pt">Cocoricó - T05E26</title>
@@ -19772,14 +19623,6 @@ Diretor: Olivier Jean-Marie</desc>
     <date>2008</date>
     <episode-num system="xmltv_ns">2.12</episode-num>
   </programme>
-  <programme start="20261228191900 -0400" stop="20261228194700 -0400" channel="PlutoTV/br#63221e41af69b500076f84e7">
-    <title lang="pt">Os Padrinhos Mágicos - T09E20</title>
-    <sub-title lang="pt">Padrinho mágico da terceira idade</sub-title>
-    <desc lang="pt">1. Crocker procura uma nova fonte de magia na casa de Timmy. Percebendo que é  Sparky, Crocker  tenta virá-lo contra Timmy. / Crocker se classifica na curva de Gauss, então  Timmy deseja que todos fossem mais burros do que ele.
-Gêneros: Children &amp; Family</desc>
-    <date>1</date>
-    <episode-num system="xmltv_ns">8.19</episode-num>
-  </programme>
   <programme start="20261228194700 -0400" stop="20261228201600 -0400" channel="PlutoTV/br#63221e41af69b500076f84e7">
     <title lang="pt">Os Padrinhos Mágicos - T09E21</title>
     <sub-title lang="pt">A escola do Crock</sub-title>
@@ -20756,14 +20599,6 @@ Diretor: Yoshio Takeuchi</desc>
     <date>2002</date>
     <episode-num system="xmltv_ns">2.26</episode-num>
   </programme>
-  <programme start="20261228192300 -0400" stop="20261228194800 -0400" channel="PlutoTV/br#638df93ae2f2a3000737c168">
-    <title lang="pt">Detetives Médicos - T13E24</title>
-    <sub-title lang="pt">Como Falha</sub-title>
-    <desc lang="pt">1. A mulher na parte de trás do caminhão estava agitando os braços, gritando. Eles pensaram que ela estava fazendo isso por diversão.
-Gêneros: Documentary</desc>
-    <date>1</date>
-    <episode-num system="xmltv_ns">12.23</episode-num>
-  </programme>
   <programme start="20261228194800 -0400" stop="20261228201400 -0400" channel="PlutoTV/br#638df93ae2f2a3000737c168">
     <title lang="pt">Detetives Médicos - T14E03</title>
     <sub-title lang="pt">A Cozinha do Inferno</sub-title>
@@ -21707,14 +21542,6 @@ Gêneros: Anime</desc>
 Gêneros: Anime</desc>
     <date>1</date>
     <episode-num system="xmltv_ns">0.47</episode-num>
-  </programme>
-  <programme start="20261228193000 -0400" stop="20261228195900 -0400" channel="PlutoTV/br#63988c2750108d00072e2686">
-    <title lang="pt">Super Onze - T01E01</title>
-    <sub-title lang="pt">Vamos jogar futebol</sub-title>
-    <desc lang="pt">1. O clube de futebol há muito negligenciado do Raimon Junior High recebe subitamente um pedido para jogar uma partida contra a lendária Academia Teikoku! Mas há um problema!
-Gêneros: Anime</desc>
-    <date>1</date>
-    <episode-num system="xmltv_ns">0.0</episode-num>
   </programme>
   <programme start="20261228195900 -0400" stop="20261228202800 -0400" channel="PlutoTV/br#63988c2750108d00072e2686">
     <title lang="pt">Super Onze - T01E02</title>
@@ -22825,14 +22652,6 @@ Diretor: Sebastian Montes, Jamie Vickers, Brendan Clogher</desc>
     <date>2019</date>
     <episode-num system="xmltv_ns">0.25</episode-num>
   </programme>
-  <programme start="20261229164800 -0400" stop="20261229171600 -0400" channel="PlutoTV/br#63dd5c904e83e700088fb68a">
-    <title lang="pt">As Tartarugas Ninja - T01E01</title>
-    <sub-title lang="pt">O surgimento das Tartarugas Parte 1</sub-title>
-    <desc lang="pt">1. Quando o Mestre Splinter permite que as Tartarugas Ninjas visitem a superfície da cidade pela primeira vez, elas descobrem que este mundo não é tão simples como parece.
-Gêneros: Children &amp; Family</desc>
-    <date>1</date>
-    <episode-num system="xmltv_ns">0.0</episode-num>
-  </programme>
   <programme start="20261229171600 -0400" stop="20261229174600 -0400" channel="PlutoTV/br#63dd5c904e83e700088fb68a">
     <title lang="pt">As Tartarugas Ninja - T01E02</title>
     <sub-title lang="pt">O surgimento das Tartarugas Parte 2</sub-title>
@@ -22864,16 +22683,6 @@ Gêneros: Children &amp; Family</desc>
 Gêneros: Children &amp; Family</desc>
     <date>1</date>
     <episode-num system="xmltv_ns">0.4</episode-num>
-  </programme>
-  <programme start="20261228185500 -0400" stop="20261228194700 -0400" channel="PlutoTV/br#63eb9c5351f5d000085e8d7e">
-    <title lang="pt">CSI: Miami - T04E25</title>
-    <sub-title lang="pt">Um Dos Seus</sub-title>
-    <desc lang="pt">2006. A busca de Horatio e Delko por Antônio Riaz continua. Os federais tomam conta do laboratório e investigam cada membro da equipe quando $12.000,00 desaparece de uma apreensão de drogas. O espião do departamento é revelado.
-Gêneros: Action &amp; Adventure
-Elenco: David Caruso, Emily Procter, Adam Rodriguez, Jonathan Togo, Rex Linn, Eva La Rue, Eddie Cibrian
-Diretor: Matt Earl Beesley</desc>
-    <date>2006</date>
-    <episode-num system="xmltv_ns">3.24</episode-num>
   </programme>
   <programme start="20261228194700 -0400" stop="20261228203900 -0400" channel="PlutoTV/br#63eb9c5351f5d000085e8d7e">
     <title lang="pt">CSI: Miami - T05E01</title>
@@ -23371,16 +23180,6 @@ Gêneros: Action &amp; Adventure</desc>
     <date>1</date>
     <episode-num system="xmltv_ns">1.13</episode-num>
   </programme>
-  <programme start="20261228193300 -0400" stop="20261228202500 -0400" channel="PlutoTV/br#63eb9fdda995710008991c54">
-    <title lang="pt">NCIS - T01E01</title>
-    <sub-title lang="pt">Morte Na Força Aérea 1</sub-title>
-    <desc lang="pt">2004. Enquanto na Força Aérea 1, um comandante da marinha morre. Agentes da NCIS decidem assumir por conta própria a investigação e forçam a agente do Serviço Secreto Kate Todd a ajudá-los.
-Gêneros: Action &amp; Adventure
-Elenco: David Mccallum, Mark Harmon, Michael Weatherly, Pauley Perrette, Sasha Alexander
-Diretor: Donald P. Bellisario</desc>
-    <date>2004</date>
-    <episode-num system="xmltv_ns">0.0</episode-num>
-  </programme>
   <programme start="20261228202500 -0400" stop="20261228211700 -0400" channel="PlutoTV/br#63eb9fdda995710008991c54">
     <title lang="pt">NCIS - T01E02</title>
     <sub-title lang="pt">Paraquedas</sub-title>
@@ -23650,16 +23449,6 @@ Elenco: Brian Dietzen, Cote De Pablo, David Mccallum, Mark Harmon, Michael Weath
 Diretor: Dan Lerner</desc>
     <date>2005</date>
     <episode-num system="xmltv_ns">1.4</episode-num>
-  </programme>
-  <programme start="20261228192600 -0400" stop="20261228195200 -0400" channel="PlutoTV/br#63eba189c111bc0008ff59c5">
-    <title lang="pt">Moranguinho - Aventuras em Tutti Frutti - T01E07</title>
-    <sub-title lang="pt">Faça seu Melhor</sub-title>
-    <desc lang="pt">2010. Strawberry preenche os correios e descobre que, às vezes, mesmo quando você dá o seu melhor, as coisas nem sempre saem como planejado.
-Gêneros: Children &amp; Family
-Elenco: Anna Cummer, Ashleigh Ball, Ingrid Nilson
-Diretor: Brent Bouchard, Ishi Rudell</desc>
-    <date>2010</date>
-    <episode-num system="xmltv_ns">0.6</episode-num>
   </programme>
   <programme start="20261228195200 -0400" stop="20261228201900 -0400" channel="PlutoTV/br#63eba189c111bc0008ff59c5">
     <title lang="pt">Moranguinho - T04E04</title>
@@ -25752,16 +25541,6 @@ Diretor: Jamie Whitney</desc>
     <date>2013</date>
     <episode-num system="xmltv_ns">0.13</episode-num>
   </programme>
-  <programme start="20261229141637 -0400" stop="20261229144437 -0400" channel="PlutoTV/br#6495c7ad115d060008bf6df0">
-    <title lang="pt">Patrulha Canina - T01E01</title>
-    <sub-title lang="pt">O filhote faz um splash / O Festival de Outono dos filhotes</sub-title>
-    <desc lang="pt">2013. O barco do Capitão Rodovalho encalhou nas pedras e Ryder e a Patrulha Canina entram em ação. / Uma tempestade de neve ameaça a plantação da fazendeira Yumi e ela fica com medo de acabar com a colheita para o festival de outono.
-Gêneros: Children &amp; Family
-Elenco: Thorne, Alex, Samuel, Tristan, Ralston, Stuart, Munroe, Gage, Cohen, Devan
-Diretor: Jamie Whitney</desc>
-    <date>2013</date>
-    <episode-num system="xmltv_ns">0.0</episode-num>
-  </programme>
   <programme start="20261229144437 -0400" stop="20261229151237 -0400" channel="PlutoTV/br#6495c7ad115d060008bf6df0">
     <title lang="pt">Patrulha Canina - T01E26</title>
     <sub-title lang="pt">Os filhotes e o tesouro pirata</sub-title>
@@ -26372,15 +26151,6 @@ Gêneros: Reality</desc>
     <date>1</date>
     <episode-num system="xmltv_ns">11.10</episode-num>
   </programme>
-  <programme start="20261228191800 -0400" stop="20261228194700 -0400" channel="PlutoTV/br#64c92f965580090008084968">
-    <title lang="pt">Naruto Shippuden</title>
-    <sub-title lang="pt">KAKASHI HATAKE, O HOKAGE</sub-title>
-    <desc lang="pt">2011. Naruto reúne os seus amigos e diz a eles que derrotará Sasuke sozinho.
-Gêneros: Anime
-Elenco: Ursula Bezerra, Robson Kumode, Tati Keplmair, Elcio Sodre, Vagner Fagundes, Flavia Narciso</desc>
-    <date>2011</date>
-    <episode-num system="xmltv_ns">9.218</episode-num>
-  </programme>
   <programme start="20261228194700 -0400" stop="20261228201600 -0400" channel="PlutoTV/br#64c92f965580090008084968">
     <title lang="pt">Naruto Shippuden</title>
     <sub-title lang="pt">A PROFECIA DO GRANDE SÁBIO</sub-title>
@@ -26830,16 +26600,6 @@ Gêneros: Anime
 Elenco: Ursula Bezerra, Robson Kumode, Tati Keplmair, Elcio Sodre, Vagner Fagundes, Flavia Narciso</desc>
     <date>2012</date>
     <episode-num system="xmltv_ns">11.268</episode-num>
-  </programme>
-  <programme start="20261228192500 -0400" stop="20261228195000 -0400" channel="PlutoTV/br#655e5bc94261ca000810cb17">
-    <title lang="pt">Tratamento de Choque - T02E14</title>
-    <sub-title lang="pt">Charlie e Kate dão uma cavalgada</sub-title>
-    <desc lang="pt">2013. Charlie leva seu grupo para fazer uma sessão de equoterapia.
-Gêneros: Comedy
-Elenco: Charlie Sheen, Selma Blair, Shawnee Smith, Daniela Bobadilla, Noureen DeWulf, Michael Arden, Derek Anderson, Barry Corbin and Martin Sheen
-Diretor: Bob Koherr</desc>
-    <date>2013</date>
-    <episode-num system="xmltv_ns">1.13</episode-num>
   </programme>
   <programme start="20261228195000 -0400" stop="20261228201500 -0400" channel="PlutoTV/br#655e5bc94261ca000810cb17">
     <title lang="pt">Tratamento de Choque - T02E15</title>
@@ -28736,14 +28496,6 @@ Elenco: Vagner Fagundes, Diego Lima, Robson Kumode, Diego Marques, Úrsula Bezer
 Diretor: Hiroyuki Yamashita</desc>
     <date>2019</date>
     <episode-num system="xmltv_ns">7.94</episode-num>
-  </programme>
-  <programme start="20261228192200 -0400" stop="20261228195100 -0400" channel="PlutoTV/br#65d9167818036500080e8780">
-    <title lang="pt">Hunter x Hunter - T01E40</title>
-    <sub-title lang="pt">Usuários x de Nen x Unidos?</sub-title>
-    <desc lang="pt">1. Kurapika e os outros candidatos a emprego são atacados na mansão de um coletor de carne.
-Gêneros: Anime</desc>
-    <date>1</date>
-    <episode-num system="xmltv_ns">0.39</episode-num>
   </programme>
   <programme start="20261228195100 -0400" stop="20261228202000 -0400" channel="PlutoTV/br#65d9167818036500080e8780">
     <title lang="pt">Hunter x Hunter - T01E41</title>
@@ -30716,16 +30468,6 @@ Elenco: Matt Stone, Trey Parker
 Diretor: Trey Parker</desc>
     <date>2013</date>
     <episode-num system="xmltv_ns">16.2</episode-num>
-  </programme>
-  <programme start="20261228192500 -0400" stop="20261228195200 -0400" channel="PlutoTV/br#65df713dec9fda0008b7a81d">
-    <title lang="pt">South Park - T01E05</title>
-    <sub-title lang="pt">Um elefante faz amor com um porco</sub-title>
-    <desc lang="pt">1997. Os rapazes querem se destacar na aula de genética para irritar Terrance e estão tentando fazer um cruzamento entre o elefante de Kyle com a porca do Cartman, "Fofa".
-Gêneros: Comedy
-Elenco: April Stewart, Isaac Hayes, Matt Stone, Mona Marshall, Trey Parker
-Diretor: Eric Stough, Trey Parker</desc>
-    <date>1997</date>
-    <episode-num system="xmltv_ns">0.4</episode-num>
   </programme>
   <programme start="20261228195200 -0400" stop="20261228202000 -0400" channel="PlutoTV/br#65df713dec9fda0008b7a81d">
     <title lang="pt">South Park - T01E10</title>
@@ -36254,14 +35996,6 @@ Gêneros: Reality</desc>
 Gêneros: Reality</desc>
     <date>1970</date>
   </programme>
-  <programme start="20261228192500 -0400" stop="20261228195000 -0400" channel="PlutoTV/br#687007a8ee4155e89a8f6d67">
-    <title lang="pt">Pokémon: Diamante e Pérola - T10E36</title>
-    <sub-title lang="pt">Uma Esfera Secreta de Influência!</sub-title>
-    <desc lang="pt">1. Ao chegar na Cidade de Eterna para a próxima Batalha de Ginásio de Ash, nossos heróis testemunham os resultados de um grande roubo do museu de história local!
-Gêneros: Anime</desc>
-    <date>1</date>
-    <episode-num system="xmltv_ns">9.35</episode-num>
-  </programme>
   <programme start="20261228195000 -0400" stop="20261228201500 -0400" channel="PlutoTV/br#687007a8ee4155e89a8f6d67">
     <title lang="pt">Pokémon: Diamante e Pérola - T10E37</title>
     <sub-title lang="pt">O Doce Perfume de Gardênia!</sub-title>
@@ -36711,14 +36445,6 @@ Gêneros: Anime</desc>
 Gêneros: Anime</desc>
     <date>1</date>
     <episode-num system="xmltv_ns">10.40</episode-num>
-  </programme>
-  <programme start="20261228191900 -0400" stop="20261228194700 -0400" channel="PlutoTV/br#68b88ae1943f6fb1fb2ad749">
-    <title lang="pt">Smurfs</title>
-    <sub-title lang="pt">Os Smurfs Da Távola Redonda</sub-title>
-    <desc lang="pt">1. Os Smurfs Da Távola Redonda
-Gêneros: Comedy</desc>
-    <date>1</date>
-    <episode-num system="xmltv_ns">8.243</episode-num>
   </programme>
   <programme start="20261228194700 -0400" stop="20261228200200 -0400" channel="PlutoTV/br#68b88ae1943f6fb1fb2ad749">
     <title lang="pt">Smurfs</title>
@@ -37520,16 +37246,6 @@ Diretor: Dave Cox, Ray Jafelice - Director</desc>
     <date>1983</date>
     <episode-num system="xmltv_ns">0.64</episode-num>
   </programme>
-  <programme start="20261229084500 -0400" stop="20261229091200 -0400" channel="PlutoTV/br#69162648d03565d6c8c8df97">
-    <title lang="pt">Inspetor Bugiganga - T01E01</title>
-    <sub-title lang="pt">Lago Monstro</sub-title>
-    <desc lang="pt">1983. O Inspetor Bugiganga evita que o Professor Frafkin, o maior cientista do mundo, seja raptado pelo Dr. Garra.
-Gêneros: Comedy
-Elenco: Don Adams - Inspector Gadget, Cree Summer Francks - Penny, Frank Welker - Brain
-Diretor: Dave Cox, Ray Jafelice - Director</desc>
-    <date>1983</date>
-    <episode-num system="xmltv_ns">0.0</episode-num>
-  </programme>
   <programme start="20261229091200 -0400" stop="20261229093900 -0400" channel="PlutoTV/br#69162648d03565d6c8c8df97">
     <title lang="pt">Inspetor Bugiganga - T01E02</title>
     <sub-title lang="pt">Lá Na Fazenda</sub-title>
@@ -37727,16 +37443,6 @@ Gêneros: Comedy</desc>
 Gêneros: Comedy</desc>
     <date>1</date>
     <episode-num system="xmltv_ns">0.22</episode-num>
-  </programme>
-  <programme start="20261228185822 -0400" stop="20261228194822 -0400" channel="PlutoTV/br#691627e4a29a6123e400b3e0">
-    <title lang="pt">Quando Chama o Coração - T01E01</title>
-    <sub-title lang="pt">Achados e Perdidos</sub-title>
-    <desc lang="pt">2014. A jovem e determinada ELIZABETH THATCHER chega à zona rural de Vale do Carvão; onde aceitou um cargo de professora; e logo se depara com os desafios que acompanham a vida na pradaria.
-Gêneros: Drama
-Elenco: Erin Krakow, Daniel Lissing, Chelah Horsdal, Martin Cummins, Adrian Hough, Steve Bacic, Loretta Walsh, And Lori Loughlin
-Diretor: Michael Landon Jr.</desc>
-    <date>2014</date>
-    <episode-num system="xmltv_ns">0.0</episode-num>
   </programme>
   <programme start="20261228194822 -0400" stop="20261228203822 -0400" channel="PlutoTV/br#691627e4a29a6123e400b3e0">
     <title lang="pt">Quando Chama o Coração - T01E02</title>
@@ -42687,106 +42393,6 @@ Gêneros: Sports</desc>
     <desc lang="pt">Ali deixa sua cidade natal com memórias dolorosas. Um acidente no aeroporto o impede de chegar a tempo para a reunião mais importante de sua vida.</desc>
     <episode-num system="xmltv_ns">19.1</episode-num>
   </programme>
-  <programme start="20261228190000 -0400" stop="20261228230000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261228230000 -0400" stop="20261229030000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261229030000 -0400" stop="20261229070000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261229070000 -0400" stop="20261229110000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261229110000 -0400" stop="20261229150000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261229150000 -0400" stop="20261229190000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261229190000 -0400" stop="20261229230000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261229230000 -0400" stop="20261230030000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261230030000 -0400" stop="20261230070000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261230070000 -0400" stop="20261230110000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261230110000 -0400" stop="20261230150000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261230150000 -0400" stop="20261230190000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261230190000 -0400" stop="20261230230000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261230230000 -0400" stop="20261231030000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261231030000 -0400" stop="20261231070000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261231070000 -0400" stop="20261231110000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261231110000 -0400" stop="20261231150000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261231150000 -0400" stop="20261231190000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261231190000 -0400" stop="20261231230000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20261231230000 -0400" stop="20270101030000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20270101030000 -0400" stop="20270101070000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20270101070000 -0400" stop="20270101110000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20270101110000 -0400" stop="20270101150000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20270101150000 -0400" stop="20270101190000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
-  <programme start="20270101190000 -0400" stop="20270101230000 -0400" channel="TVCamara.br@SD">
-    <title lang="pt">Programação TV Câmara</title>
-    <desc lang="pt">Confira a programação da TV Câmara.</desc>
-  </programme>
   <programme start="20261228190000 -0400" stop="20261228200000 -0400" channel="TVCultura.br@SD">
     <title lang="pt">Cartão Verde</title>
     <desc lang="pt">O tradicional programa da emissora traz ao telespectador uma análise séria e aprofundada do futebol, dialogando com outras vertentes da cultura, como a música e a literatura.</desc>
@@ -42797,21 +42403,15 @@ Gêneros: Sports</desc>
     <desc lang="pt">No ar de segunda a sábado, o Jornal da Cultura apresenta os principais fatos do Brasil e do mundo, sempre com comentários de especialistas.</desc>
     <episode-num system="xmltv_ns">80.361</episode-num>
   </programme>
-  <programme start="20261228210000 -0400" stop="20261228220000 -0400" channel="TVCultura.br@SD">
-    <title lang="pt">TV Cultura - T01E01</title>
-    <sub-title lang="pt">TV Cultura</sub-title>
-    <desc lang="pt">1970. TV Cultura é o canal onde todas ideias e pensamentos são debatidos e estudados. As melhores entrevistas em programas de diferentes formatos, mas sempre com o mesmo propósito: aprofundar as ideias. Na Pluto TV.
-Gêneros: News &amp; Information</desc>
-    <date>1970</date>
-    <episode-num system="xmltv_ns">0.0</episode-num>
+  <programme start="20261228210000 -0400" stop="20261228223000 -0400" channel="TVCultura.br@SD">
+    <title lang="pt">Roda Viva</title>
+    <desc lang="pt">Há mais de 30 anos no ar, é um dos mais tradicionais programas de entrevista da TV brasileira.</desc>
+    <episode-num system="xmltv_ns">21.361</episode-num>
   </programme>
-  <programme start="20261228220000 -0400" stop="20261228230000 -0400" channel="TVCultura.br@SD">
-    <title lang="pt">TV Cultura - T01E01</title>
-    <sub-title lang="pt">TV Cultura</sub-title>
-    <desc lang="pt">1970. TV Cultura é o canal onde todas ideias e pensamentos são debatidos e estudados. As melhores entrevistas em programas de diferentes formatos, mas sempre com o mesmo propósito: aprofundar as ideias. Na Pluto TV.
-Gêneros: News &amp; Information</desc>
-    <date>1970</date>
-    <episode-num system="xmltv_ns">0.0</episode-num>
+  <programme start="20261228223000 -0400" stop="20261228230000 -0400" channel="TVCultura.br@SD">
+    <title lang="pt">Metrópolis</title>
+    <desc lang="pt">O Metrópolis é dedicado ao mundo da arte e da cultura, abordando música, cinema, teatro, artes plásticas, moda, games e comportamento.</desc>
+    <episode-num system="xmltv_ns">22.361</episode-num>
   </programme>
   <programme start="20261228230000 -0400" stop="20261229000000 -0400" channel="TVCultura.br@SD">
     <title lang="pt">Persona em Foco</title>
